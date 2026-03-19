@@ -59,3 +59,8 @@ This repository includes a GitHub Actions workflow at `.github/workflows/deploy-
 
 After the workflow succeeds, your site will be available at:
 `https://mysticalg.github.io/GrandTheftAutoMini/`.
+
+## Support
+
+If you'd like to support this project, you can buy me a coffee:
+[buymeacoffee.com/dhooksterm](https://buymeacoffee.com/dhooksterm)
